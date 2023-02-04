@@ -1,3 +1,26 @@
 Welcome to the HashCache wiki!
 
 [Project Problem Description [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
+
+# Members
+|      Name      |   CCID   |
+| -------------- | ---------|
+| Freddy Laverde | borjalav |
+| Katrina Wong   | kgwong   |
+| Leon Vajtner   | vajtner  |
+| Robyn Woudstra | rwoudstr |
+| Ryan Cooper    | rdc      |
+| Syed Dhrubo    | syedtasd |
+
+# Meeting Minutes
+* 
+
+# Project Milestones
+### Part 1
+> * 
+### Part 2
+> * 
+### Part 3
+> * 
+
+# Misc
