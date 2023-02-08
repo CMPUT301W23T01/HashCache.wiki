@@ -14,6 +14,8 @@ Welcome to the HashCache wiki!
 
 # Meeting Minutes
 * [2023-01-29](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-01-29)
+* [2023-02-03](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-03)
+* [2023-02-07](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-07)
 
 # Project Milestones
 ### Part 1
