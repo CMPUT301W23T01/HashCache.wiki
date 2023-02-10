@@ -6,8 +6,8 @@
 5.
 
 # Risk-levels
-> Low:
-> Medium:
-> High:
+* Low:
+* Medium:
+* High:
 
 **Full description of individual user stores is in the product backlog**
