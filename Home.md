@@ -16,7 +16,9 @@ Welcome to the HashCache wiki!
 * [2023-01-29](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-01-29)
 * [2023-02-03](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-03)
 * [2023-02-07](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-07)
-* [2023-02-08](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-08)
+* [2023-02-08](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-08)  
+* [2023-02-11](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-11)  
+* [2023-02-12](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-12)
 
 # Project Milestones
 ### Part 1
