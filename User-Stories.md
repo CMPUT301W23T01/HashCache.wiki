@@ -11,3 +11,5 @@
 * High:
 
 **Full description of individual user stores is in the product backlog**
+
+# Plan to complete for Part 3
