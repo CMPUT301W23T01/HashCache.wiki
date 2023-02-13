@@ -9,15 +9,21 @@ As a player, I want to add new QR codes to my account.
 - When the button is clicked, a new activity is displayed where the camera is activated, and a rectangle can be seen on the screen indicating the user to position the phone in such a way that the QR code to be taken is inside this rectangle.
 - Using ML Kit on Android, parse the barcode and gets its raw value.
 
+## Unknowns
+- None
 
 # US 01.02.01
 As a player, I want to see what QR codes I have added to my account.
 
 **Rationale:**  Gives the player the ability to see information of QR codes and gives them an idea of what QR codes they are yet to scan.
+
 ## Acceptance Criteria:
 - Button to go to profile screen 
 - List containing all QR Codes
 - QR codes added to database
+
+## Unknowns
+- None
 
 # US 01.03.01
 As a player, I want to remove QR codes from my account.
@@ -29,6 +35,9 @@ As a player, I want to remove QR codes from my account.
 - individually
 - QR codes are removed from database
 
+## Unknowns
+- None
+
 # US 01.04.01
 As a player, I want to see my highest and lowest scoring QR codes.
 
@@ -37,6 +46,9 @@ As a player, I want to see my highest and lowest scoring QR codes.
 ## Acceptance Criteria
 - Be able to get the max and min of points from the database and get the corresponding QR code
 - View to display the max and min QR code
+
+## Unknowns
+- None
 
 # US 01.05.01
 As a player, I want to see the sum of scores of QR codes that I have scanned.
@@ -72,6 +84,9 @@ As a player, I want to see other player’s profiles
 - Ability to fetch from the database all other user that are not the one currently playing
 - Layout to be able to scroll threw everyone profile. 
 
+## Unknowns
+- None
+
 # US 02.01.01
 As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 
@@ -83,6 +98,9 @@ As a player, I want to be able to scan QR codes and record a photo of the locati
 - Must be able to store the photo in the database
 - Page to allow the user to open the camera and perform this action
 
+## Unknowns
+- None
+
 # US 02.02.01
 As a player, I want to be able to comment on QR codes.
 
@@ -91,6 +109,9 @@ As a player, I want to be able to comment on QR codes.
 ## Acceptance Criteria 
 - Code to store comments in the database
 - Functionality to allow the user to add comments. A button and location to edit text
+
+## Unknowns
+- None
 
 # US 02.03.01
 As a player, I want to be able to browse QR codes that other players have scanned.
@@ -101,12 +122,19 @@ As a player, I want to be able to browse QR codes that other players have scanne
 - A page to view a profiles QR codes
 - Ability to get the QR codes from the database for an individual profile.
 
-As a player, I want to see that other players have scanned the same QR code.
+## Unknowns
+- None
 
 # US 02.04.01
+As a player, I want to see that other players have scanned the same QR code.
+
+**Rationale:** Allows the user to see what QR codes are common
 ## Acceptance Criteria
 - functionality to quickly. (QR codes should be sorted so we can quickly check what use have scanned the same QR)
 - For each QR code in your profile there must be a way to view each player who has scanned the same QR code.
+
+## Unknowns
+- None
 
 # US 02.05.01
 As a player, I want QR codes to have a unique human readable name.
@@ -117,6 +145,9 @@ As a player, I want QR codes to have a unique human readable name.
 - Functionality to procedural generate human readable names
 - Ability to store and see each name
 
+## Unknowns
+- None
+
 # US 02.06.01
 As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
 
@@ -125,6 +156,9 @@ As a player, I want to see a visual representation of a QR code relatively uniqu
 ## Acceptance Criteria
 - Generate an image that is unique to each QR code. Must exist a one to one mapping from each unique QR code to a unique image.
 - Ability to display the image of each corresponding QR code
+
+## Unknowns
+- None
 
 # US 04.01.01
 As a player, I want a profile with a unique username and my contact information. 
@@ -135,6 +169,9 @@ As a player, I want a profile with a unique username and my contact information.
 - When making a profile must make sure there name is unique
 - Ability to edit and view contact information of the player
 
+## Unknowns
+- None
+
 # US 04.02.01
 As a player, I do not want to log into my application using a username and password as my device can identify me.
 
@@ -143,6 +180,7 @@ As a player, I do not want to log into my application using a username and passw
 ## Acceptance Criteria
 - Way to securely identify a device. An save the fact that the device is attach to that account
 - Login screen only pops up if player is not currently logged in.
+
 
 # US 05.01.01
 As a player, I want to search for other players by username
@@ -198,6 +236,9 @@ As a player, I want an estimate of my ranking for the highest scoring unique QR 
 - Functionality to determine what QR codes are unique
 - Display that shows what QR code out of their list is the highest scoring
 
+## Unknowns
+- None
+
 # US 08.01.01
 As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 
@@ -205,6 +246,9 @@ As a player, I don’t want the actual code recorded. E.g., so I can scan and sc
 
 ## Acceptance criteria 
 - Safe encryption algorithm to encrypt the user codes to some not related to the actually QR code
+
+## Unknowns
+- None
 
 # US 08.02.01
 As a player, I want to be able to decline recording geolocation for privacy reasons.
@@ -215,6 +259,9 @@ As a player, I want to be able to decline recording geolocation for privacy reas
 - Screen to allow user to decline private options
 - Every feature that uses privacy has functionality to deal with player who have declined recording
 
+## Unknowns
+- None
+
 # US 09.01.01
 As an owner, I don’t want to store big images online.
 
@@ -222,3 +269,6 @@ As an owner, I don’t want to store big images online.
 
 ## Acceptance criteria
 - Functionality to use a compression algorithm that runs before storing the photos 
+
+## Unknowns
+- None
