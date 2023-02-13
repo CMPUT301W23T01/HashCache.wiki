@@ -1,5 +1,7 @@
 # **UI Mockups**
 
+![](https://github.com/CMPUT301W23T01/Assets/blob/main/ui_mockups/UIMockups-fullView-arrows.jpg)
+
 ![](https://github.com/CMPUT301W23T01/Assets/blob/main/ui_mockups/ui1.png)
 ![](https://github.com/CMPUT301W23T01/Assets/blob/main/ui_mockups/ui2.png)
 ![](https://github.com/CMPUT301W23T01/Assets/blob/main/ui_mockups/ui3.png)
