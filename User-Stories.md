@@ -23,7 +23,7 @@ As a player, I want to see what QR codes I have added to my account.
 - QR codes added to database
 
 ## Unknowns
-- None
+- If you scan the same code twice. Does the app count how many times you have scanned a code or do all scans have to be unique
 
 # US 01.03.01
 As a player, I want to remove QR codes from my account.
@@ -85,7 +85,7 @@ As a player, I want to see other player’s profiles
 - Layout to be able to scroll threw everyone profile. 
 
 ## Unknowns
-- None
+- What information can you see of other player's profiles
 
 # US 02.01.01
 As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
@@ -158,7 +158,7 @@ As a player, I want to see a visual representation of a QR code relatively uniqu
 - Ability to display the image of each corresponding QR code
 
 ## Unknowns
-- None
+- What does relatively mean here does each possible QR code need a unique visual ?
 
 # US 04.01.01
 As a player, I want a profile with a unique username and my contact information. 
@@ -181,6 +181,8 @@ As a player, I do not want to log into my application using a username and passw
 - Way to securely identify a device. An save the fact that the device is attach to that account
 - Login screen only pops up if player is not currently logged in.
 
+## Unknowns
+- None
 
 # US 05.01.01
 As a player, I want to search for other players by username
@@ -190,6 +192,9 @@ As a player, I want to search for other players by username
 ## Acceptance Criteria
 - A search bar
 - Functionality to search through the database for players profiles by username
+
+## Unknowns
+- None
 
 # US 05.02.01
 As a player, I want to search for nearby QR codes by using geolocation.
@@ -201,6 +206,9 @@ As a player, I want to search for nearby QR codes by using geolocation.
 - Display to screen the nearby QR codes.
 - Must decide on how far is consider nearby
 
+## Unknowns
+- None
+
 # US 06.01.01
 As a player, I want to see a map of geo-locations of nearby QR codes.
 
@@ -210,7 +218,6 @@ As a player, I want to see a map of geo-locations of nearby QR codes.
 - QR codes must contain there geolocation in the database
 - Ability to get the geolocation from the database
 - A map view that displays QR codes as pins or icons on the map. At there correct location
-
 
 ## Unknowns
 - What map library to use to handle geolocations
@@ -225,7 +232,7 @@ As a player, I want to see game-wide high scores of all players.
 - A leader board screen
 
 ## Unknowns
-- None
+- How many player should we list on the leaderboard
 
 # US 07.02.01
 As a player, I want an estimate of my ranking for the highest scoring unique QR code.
@@ -245,7 +252,7 @@ As a player, I don’t want the actual code recorded. E.g., so I can scan and sc
 **Rationale:** To keep the user safe from leaking sensitive information
 
 ## Acceptance criteria 
-- Safe encryption algorithm to encrypt the user codes to some not related to the actually QR code
+- Database does not store QR code.
 
 ## Unknowns
 - None
