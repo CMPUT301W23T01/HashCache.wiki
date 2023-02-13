@@ -23,7 +23,8 @@ Welcome to the HashCache wiki!
 # Project Milestones
 ### Part 1
 > * [Product Backlog](https://github.com/CMPUT301W23T01/HashCache/wiki/User-Stories)
-> * [Object Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W23T01/HashCache/wiki/Object-Oriented-Analysis-(CRC-cards))
+> * [Object Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W23T01/HashCache/wiki/Object-Oriented-Analysis-(CRC-cards))  
+> * [UI Mockups and Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-Mockups-and-Storyboard)  
 ### Part 2
 > * 
 ### Part 3
