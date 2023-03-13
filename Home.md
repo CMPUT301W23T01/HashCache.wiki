@@ -30,6 +30,7 @@ Welcome to the HashCache wiki!
 > * [UI Mockups and Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-Mockups-and-Storyboard)  
 ### Part 3
 > * [Known Crashes](https://github.com/CMPUT301W23T01/HashCache/wiki/Known-Crash-Issues)
+> * [Updated Mocks/Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Mockups-Storyboard)
 ### Part 4
 > * 
 
