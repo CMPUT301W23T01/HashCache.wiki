@@ -31,7 +31,7 @@ Welcome to the HashCache wiki!
 ### Part 3
 > * [Known Crashes](https://github.com/CMPUT301W23T01/HashCache/wiki/Known-Crash-Issues)
 > * [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5/views/1)
-> * [Object Oriented Analysis (UML)]
+> * [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/Assets/blob/main/temp%20uml.png)
 > * [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Storyboard)
 > * [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-UI-Mockups)
 > * See Meeting Notes for Sprint Planning
