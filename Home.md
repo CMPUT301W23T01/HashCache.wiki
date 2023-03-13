@@ -24,13 +24,13 @@ Welcome to the HashCache wiki!
 * [2023-03-07](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-03-07)
 
 # Project Milestones
-### Part 1
+### Part 2
 > * [Product Backlog](https://github.com/CMPUT301W23T01/HashCache/wiki/User-Stories)
 > * [Object Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W23T01/HashCache/wiki/Object-Oriented-Analysis-(CRC-cards))  
 > * [UI Mockups and Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-Mockups-and-Storyboard)  
-### Part 2
-> * 
 ### Part 3
+> * [Known Crashes](https://github.com/CMPUT301W23T01/HashCache/wiki/Known-Crash-Issues)
+### Part 4
 > * 
 
 # Misc
