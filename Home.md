@@ -35,7 +35,6 @@ Welcome to the HashCache wiki!
 > * [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Storyboard)
 > * [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-UI-Mockups)
 > * See Meeting Notes for Sprint Planning
->[x] Deliverables
 ### Part 4
 > * 
 
