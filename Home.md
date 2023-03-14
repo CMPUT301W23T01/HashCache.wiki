@@ -34,8 +34,7 @@ Welcome to the HashCache wiki!
 > * [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Object-Oriented-Analysis-(UML))
 > * [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Storyboard)
 > * [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-UI-Mockups)
-> * See Meeting Notes for Sprint Planning
-> * [Deliverables Tracker](https://github.com/CMPUT301W23T01/HashCache/wiki/Deliverables-Part-3)
+> * See Meeting Notes for Sprint Planning  
 > * [TA Feedback](https://github.com/CMPUT301W23T01/HashCache/wiki/TA-Feedback)  
 >
 >**IMPORTANT INFORMATION FOR PART 3** : Camera permissions must be manually allowed for the HashCache app, if the app is being used on a physical device
