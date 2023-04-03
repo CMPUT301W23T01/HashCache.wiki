@@ -1,2 +1,3 @@
-[PDF file](https://github.com/CMPUT301W23T01/Assets/blob/main/UML_Part_4.pdf)
-![](https://github.com/CMPUT301W23T01/Assets/blob/main/UML_Part_4.jpeg)
+![](https://github.com/CMPUT301W23T01/Assets/blob/main/loading-mocks.png)
+![](https://github.com/CMPUT301W23T01/Assets/blob/main/map-mocks.png)
+![](https://github.com/CMPUT301W23T01/Assets/blob/main/leaderboard-mocks.png)
