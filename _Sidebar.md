@@ -1,23 +1,23 @@
-- [Home](https://github.com/CMPUT301W23T01/HashCache/wiki)
-- Meeting Minutes
+- [**Home**](https://github.com/CMPUT301W23T01/HashCache/wiki)  
+- **Meeting Minutes**
   - January [29](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-01-29)
   - February [03](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-03), [07](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-07), [08](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-08), [11](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-11), [12](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-12), [14](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-14), [21](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-02-21)
   - March [07](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-03-07), [14](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-03-14), [28](https://github.com/CMPUT301W23T01/HashCache/wiki/Meeting-2023-03-28)
-- Project Part 2
+- **Project Part 2**
   - [Product Backlog](https://github.com/CMPUT301W23T01/HashCache/wiki/User-Stories)
   - [Object Oriented Analysis (CRC Cards)](https://github.com/CMPUT301W23T01/HashCache/wiki/Object-Oriented-Analysis-(CRC-cards))
   - [UI Mockups and Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-Mockups-and-Storyboard)
-- Project Part 3
+- **Project Part 3**
   - [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5/views/1)
   - [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Object-Oriented-Analysis-(UML))
   - [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-UI-Mockups)
   - [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-3-Storyboard)
   - [Known Crashes](https://github.com/CMPUT301W23T01/HashCache/wiki/Known-Crash-Issues)
   - [TA Feedback](https://github.com/CMPUT301W23T01/HashCache/wiki/TA-Feedback)
-- Project Part 4
+- **Project Part 4**
   - [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5)
   - [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UML)
   - [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
   - [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-Storyboard)
-- [Sources & Citations](https://github.com/CMPUT301W23T01/HashCache/wiki/Sources-&-Citations)
+- [**Sources & Citations**](https://github.com/CMPUT301W23T01/HashCache/wiki/Sources-&-Citations)
 
