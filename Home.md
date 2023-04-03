@@ -43,6 +43,6 @@ Welcome to the HashCache wiki!
 ### Part 4
 > * [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
 > * [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5/views/1)
-> * [UI Mockup](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
+> * [UI Mockup](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-4-MOCKUPS)
 
 # Misc
