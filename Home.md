@@ -42,7 +42,8 @@ Welcome to the HashCache wiki!
 >**IMPORTANT INFORMATION FOR PART 3** : Camera permissions must be manually allowed for the HashCache app, if the app is being used on a physical device
 ### Part 4
 > * [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
+> * [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
 > * [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5/views/1)
-> * [UI Mockup](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-4-MOCKUPS)
+> * [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/UI-4-MOCKUPS)
 
 # Misc
