@@ -15,9 +15,9 @@
   - [Known Crashes](https://github.com/CMPUT301W23T01/HashCache/wiki/Known-Crash-Issues)
   - [TA Feedback](https://github.com/CMPUT301W23T01/HashCache/wiki/TA-Feedback)
 - Project Part 4
-  - Product Backlog
-  - Object Oriented Analysis (UML)
-  - UI Mockups
-  - Storyboard
+  - [Product Backlog](https://github.com/orgs/CMPUT301W23T01/projects/5)
+  - [Object Oriented Analysis (UML)](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UML)
+  - [UI Mockups](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-UI-Mockups)
+  - [Storyboard](https://github.com/CMPUT301W23T01/HashCache/wiki/Part-4-Storyboard)
 - [Sources & Citations](https://github.com/CMPUT301W23T01/HashCache/wiki/Sources-&-Citations)
 
